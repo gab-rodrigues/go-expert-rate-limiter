@@ -1,0 +1,11 @@
+### Testar endpoint principal
+GET http://localhost:8080/
+
+### Testar rate limiting por IP (15 requisições)
+# IDEs não suportam loops diretamente, então rode esse comando 15 vezes:
+GET http://localhost:8080/
+
+### Testar com API Key
+GET http://localhost:8080/
+API_KEY: xyz789
+

@@ -1,0 +1,39 @@
+# Rate Limiter Configuration
+# This file can be overridden by environment variables
+
+# Server Configuration
+server:
+  port: 8080
+
+# Redis Configuration
+redis:
+  addr: "localhost:6379"
+  password: ""
+  db: 0
+
+# IP Rate Limiting Configuration
+ip_rate_limit:
+  requests_per_second: 10
+  block_duration_seconds: 60
+
+# Token Rate Limiting Configuration
+token_configs:
+  abc123:
+    requests_per_second: 100
+    block_duration_seconds: 30
+    description: "Premium Token"
+  
+  def456:
+    requests_per_second: 1000
+    block_duration_seconds: 10
+    description: "Medium Token"
+    
+  xyz789:
+    requests_per_second: 1
+    block_duration_seconds: 120
+    description: "Basic Token"
+
+# Development/Debug Settings
+debug:
+  enabled: false
+  log_level: "info"
